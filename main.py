@@ -22,7 +22,7 @@ model = ChatGroq(
     temperature=0.98, max_tokens = 400
 )
 
-prompt = template.invoke({"data":docs})
+prompt = template.invoke({"data":docs[14].page_content})
 
 response = model.invoke(prompt)
 
