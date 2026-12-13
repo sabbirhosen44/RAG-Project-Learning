@@ -1,0 +1,26 @@
+
+# Environment
+.env
+.venv/
+.python-version
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector Database
+vector_db/
+
+# Data
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
